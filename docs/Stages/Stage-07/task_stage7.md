@@ -1,0 +1,20 @@
+- [ ] Document 1: Director Agent Overview
+- [ ] Document 2: Goal Analyzer Design
+- [ ] Document 3: Requirement Analyzer Design
+- [ ] Document 4: Project Planner Design
+- [ ] Document 5: Task Planner Design
+- [ ] Document 6: Dependency Engine Design
+- [ ] Document 7: Resource Planner Design
+- [ ] Document 8: Scene Planner Design
+- [ ] Document 9: Character Planner Design
+- [ ] Document 10: Environment Planner Design
+- [ ] Document 11: Material Planner Design
+- [ ] Document 12: Camera Planner Design
+- [ ] Document 13: Lighting Planner Design
+- [ ] Document 14: Animation Planner Design
+- [ ] Document 15: Render Planner Design
+- [ ] Document 16: Risk Analyzer Design
+- [ ] Document 17: Time Estimator Design
+- [ ] Document 18: Project Validator Design
+- [ ] Document 19: Plan Optimizer Design
+- [ ] Document 20: Execution Plan Generator Design

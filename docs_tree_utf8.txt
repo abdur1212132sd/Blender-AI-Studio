@@ -1,0 +1,439 @@
+﻿Folder PATH listing for volume New Volume
+Volume serial number is 00000035 4C0A:9E83
+D:\BLENDER-AI-STUDIO\DOCS
+├───Agents
+│       doc_10_10_rigging_agent.md
+│       doc_10_10_rigging_agent.md.metadata.json
+│       doc_10_11_animation_agent.md
+│       doc_10_11_animation_agent.md.metadata.json
+│       doc_10_12_rendering_agent.md
+│       doc_10_12_rendering_agent.md.metadata.json
+│       doc_10_13_simulation_agent.md
+│       doc_10_13_simulation_agent.md.metadata.json
+│       doc_10_14_geometry_nodes_agent.md
+│       doc_10_14_geometry_nodes_agent.md.metadata.json
+│       doc_10_15_uv_mapping_baking_agent.md
+│       doc_10_15_uv_mapping_baking_agent.md.metadata.json
+│       doc_10_16_asset_management_agent.md
+│       doc_10_16_asset_management_agent.md.metadata.json
+│       doc_10_17_import_export_agent.md
+│       doc_10_17_import_export_agent.md.metadata.json
+│       doc_10_19_quality_assurance_agent.md
+│       doc_10_19_quality_assurance_agent.md.metadata.json
+│       doc_10_1_ai_cognitive_architecture.md
+│       doc_10_1_ai_cognitive_architecture.md.metadata.json
+│       doc_10_20_learning_agent.md
+│       doc_10_20_learning_agent.md.metadata.json
+│       doc_10_21_research_agent.md
+│       doc_10_21_research_agent.md.metadata.json
+│       doc_10_22_optimization_agent.md
+│       doc_10_22_optimization_agent.md.metadata.json
+│       doc_10_23_recovery_agent.md
+│       doc_10_23_recovery_agent.md.metadata.json
+│       doc_10_24_multi_agent_communication_engine.md
+│       doc_10_24_multi_agent_communication_engine.md.metadata.json
+│       doc_10_25_ai_runtime_engine.md
+│       doc_10_25_ai_runtime_engine.md.metadata.json
+│       doc_10_27_end_to_end_production_pipeline.md
+│       doc_10_27_end_to_end_production_pipeline.md.metadata.json
+│       doc_10_2_director_agent.md
+│       doc_10_2_director_agent.md.metadata.json
+│       doc_10_3_planner_agent.md
+│       doc_10_3_planner_agent.md.metadata.json
+│       doc_10_4_agent_coordinator.md
+│       doc_10_4_agent_coordinator.md.metadata.json
+│       doc_10_5_modeling_agent.md
+│       doc_10_5_modeling_agent.md.metadata.json
+│       doc_10_6_character_agent.md
+│       doc_10_6_character_agent.md.metadata.json
+│       doc_10_7_environment_agent.md
+│       doc_10_7_environment_agent.md.metadata.json
+│       doc_10_9_lighting_camera_agent.md
+│       doc_10_9_lighting_camera_agent.md.metadata.json
+│       
+├───API
+├───Architecture
+│       doc_09_10_enterprise_runtime.md
+│       doc_09_10_enterprise_runtime.md.metadata.json
+│       doc_09_1_blender_connector_layer_design.md
+│       doc_09_1_blender_connector_layer_design.md.metadata.json
+│       doc_09_2_mcp_communication_layer_part1.md
+│       doc_09_2_mcp_communication_layer_part1.md.metadata.json
+│       doc_09_2_mcp_communication_layer_part2.md
+│       doc_09_2_mcp_communication_layer_part2.md.metadata.json
+│       doc_09_3_blender_addon_part1.md
+│       doc_09_3_blender_addon_part1.md.metadata.json
+│       doc_09_3_blender_addon_part2a.md
+│       doc_09_3_blender_addon_part2a.md.metadata.json
+│       doc_09_4_blender_command_bridge.md
+│       doc_09_4_blender_command_bridge.md.metadata.json
+│       doc_09_5_blender_runtime_monitoring.md
+│       doc_09_5_blender_runtime_monitoring.md.metadata.json
+│       doc_09_6_project_synchronization.md
+│       doc_09_6_project_synchronization.md.metadata.json
+│       doc_09_7_asset_management.md
+│       doc_09_7_asset_management.md.metadata.json
+│       doc_09_8_production_pipeline.md
+│       doc_09_8_production_pipeline.md.metadata.json
+│       doc_09_9_quality_assurance.md
+│       doc_09_9_quality_assurance.md.metadata.json
+│       doc_14_1_enterprise_multi_agent_architecture.md
+│       doc_14_1_enterprise_multi_agent_architecture.md.metadata.json
+│       
+├───Archive
+├───Blender
+├───Database
+├───Deployment
+├───Execution
+│       doc_13_11_material_execution_engine.md
+│       doc_13_11_material_execution_engine.md.metadata.json
+│       doc_13_12_texture_execution_engine.md
+│       doc_13_12_texture_execution_engine.md.metadata.json
+│       doc_13_13_lighting_execution_engine.md
+│       doc_13_13_lighting_execution_engine.md.metadata.json
+│       doc_13_14_camera_execution_engine.md
+│       doc_13_14_camera_execution_engine.md.metadata.json
+│       doc_13_17_rendering_execution_engine.md
+│       doc_13_17_rendering_execution_engine.md.metadata.json
+│       doc_13_18_post_processing_export_engine.md
+│       doc_13_18_post_processing_export_engine.md.metadata.json
+│       doc_13_19_part1_production_archive_learning_engine.md
+│       doc_13_19_part1_production_archive_learning_engine.md.metadata.json
+│       doc_13_19_part2_knowledge_extraction_engine.md
+│       doc_13_19_part2_knowledge_extraction_engine.md.metadata.json
+│       doc_13_19_part3_asset_intelligence_framework.md
+│       doc_13_19_part3_asset_intelligence_framework.md.metadata.json
+│       doc_13_1_execution_engine_core.md
+│       doc_13_1_execution_engine_core.md.metadata.json
+│       doc_13_3_command_generation_engine.md
+│       doc_13_3_command_generation_engine.md.metadata.json
+│       doc_13_4_execution_scheduler.md
+│       doc_13_4_execution_scheduler.md.metadata.json
+│       doc_13_6_scene_execution_engine.md
+│       doc_13_6_scene_execution_engine.md.metadata.json
+│       doc_13_7_object_creation_engine.md
+│       doc_13_7_object_creation_engine.md.metadata.json
+│       doc_13_9_modifier_execution_engine.md
+│       doc_13_9_modifier_execution_engine.md.metadata.json
+│       
+├───Implementation
+│   │   implementation_plan.md
+│   │   implementation_plan.md.metadata.json
+│   │   implementation_plan_phasec.md
+│   │   implementation_plan_phasec.md.metadata.json
+│   │   implementation_plan_phased.md
+│   │   implementation_plan_phased.md.metadata.json
+│   │   implementation_plan_stage15.md
+│   │   implementation_plan_stage15.md.metadata.json
+│   │   implementation_plan_stage2.md
+│   │   implementation_plan_stage2.md.metadata.json
+│   │   implementation_plan_stage5.md
+│   │   implementation_plan_stage5.md.metadata.json
+│   │   
+│   ├───Phase-A
+│   ├───Phase-B
+│   ├───Phase-C
+│   │       implementation_plan_phasec.md
+│   │       implementation_plan_phasec.md.metadata.json
+│   │       
+│   └───Phase-D
+│           implementation_plan_phased.md
+│           implementation_plan_phased.md.metadata.json
+│           
+├───Implementation-Phase-A
+├───Implementation-Phase-B
+├───Implementation-Phase-C
+├───Implementation-Phase-D
+├───MCP
+├───Memory
+├───Planner
+├───Stages
+│   ├───Stage-01
+│   │       doc_01_system_overview.md
+│   │       doc_01_system_overview.md.metadata.json
+│   │       doc_01_vision_engine_design.md
+│   │       doc_01_vision_engine_design.md.metadata.json
+│   │       
+│   ├───Stage-02
+│   │       doc_02_vision_engine_part2.md
+│   │       doc_02_vision_engine_part2.md.metadata.json
+│   │       implementation_plan_stage2.md
+│   │       implementation_plan_stage2.md.metadata.json
+│   │       
+│   ├───Stage-03
+│   │       doc_03_vision_engine_part3.md
+│   │       doc_03_vision_engine_part3.md.metadata.json
+│   │       task_stage3.md
+│   │       task_stage3.md.metadata.json
+│   │       
+│   ├───Stage-04
+│   │       task_stage4.md
+│   │       task_stage4.md.metadata.json
+│   │       
+│   ├───Stage-05
+│   │       implementation_plan_stage5.md
+│   │       implementation_plan_stage5.md.metadata.json
+│   │       task_stage5.md
+│   │       task_stage5.md.metadata.json
+│   │       
+│   ├───Stage-06
+│   │       task_stage6_part1.md
+│   │       task_stage6_part1.md.metadata.json
+│   │       
+│   ├───Stage-07
+│   │       task_stage7.md
+│   │       task_stage7.md.metadata.json
+│   │       
+│   ├───Stage-08
+│   │       task_stage8.md
+│   │       task_stage8.md.metadata.json
+│   │       
+│   ├───Stage-09
+│   │       doc_09_10_enterprise_runtime.md
+│   │       doc_09_10_enterprise_runtime.md.metadata.json
+│   │       doc_09_1_blender_connector_layer_design.md
+│   │       doc_09_1_blender_connector_layer_design.md.metadata.json
+│   │       doc_09_2_mcp_communication_layer_part1.md
+│   │       doc_09_2_mcp_communication_layer_part1.md.metadata.json
+│   │       doc_09_2_mcp_communication_layer_part2.md
+│   │       doc_09_2_mcp_communication_layer_part2.md.metadata.json
+│   │       doc_09_3_blender_addon_part1.md
+│   │       doc_09_3_blender_addon_part1.md.metadata.json
+│   │       doc_09_3_blender_addon_part2a.md
+│   │       doc_09_3_blender_addon_part2a.md.metadata.json
+│   │       doc_09_4_blender_command_bridge.md
+│   │       doc_09_4_blender_command_bridge.md.metadata.json
+│   │       doc_09_5_blender_runtime_monitoring.md
+│   │       doc_09_5_blender_runtime_monitoring.md.metadata.json
+│   │       doc_09_6_project_synchronization.md
+│   │       doc_09_6_project_synchronization.md.metadata.json
+│   │       doc_09_7_asset_management.md
+│   │       doc_09_7_asset_management.md.metadata.json
+│   │       doc_09_8_production_pipeline.md
+│   │       doc_09_8_production_pipeline.md.metadata.json
+│   │       doc_09_9_quality_assurance.md
+│   │       doc_09_9_quality_assurance.md.metadata.json
+│   │       
+│   ├───Stage-10
+│   │       doc_10_10_rigging_agent.md
+│   │       doc_10_10_rigging_agent.md.metadata.json
+│   │       doc_10_11_animation_agent.md
+│   │       doc_10_11_animation_agent.md.metadata.json
+│   │       doc_10_12_rendering_agent.md
+│   │       doc_10_12_rendering_agent.md.metadata.json
+│   │       doc_10_13_simulation_agent.md
+│   │       doc_10_13_simulation_agent.md.metadata.json
+│   │       doc_10_14_geometry_nodes_agent.md
+│   │       doc_10_14_geometry_nodes_agent.md.metadata.json
+│   │       doc_10_15_uv_mapping_baking_agent.md
+│   │       doc_10_15_uv_mapping_baking_agent.md.metadata.json
+│   │       doc_10_16_asset_management_agent.md
+│   │       doc_10_16_asset_management_agent.md.metadata.json
+│   │       doc_10_17_import_export_agent.md
+│   │       doc_10_17_import_export_agent.md.metadata.json
+│   │       doc_10_19_quality_assurance_agent.md
+│   │       doc_10_19_quality_assurance_agent.md.metadata.json
+│   │       doc_10_1_ai_cognitive_architecture.md
+│   │       doc_10_1_ai_cognitive_architecture.md.metadata.json
+│   │       doc_10_20_learning_agent.md
+│   │       doc_10_20_learning_agent.md.metadata.json
+│   │       doc_10_21_research_agent.md
+│   │       doc_10_21_research_agent.md.metadata.json
+│   │       doc_10_22_optimization_agent.md
+│   │       doc_10_22_optimization_agent.md.metadata.json
+│   │       doc_10_23_recovery_agent.md
+│   │       doc_10_23_recovery_agent.md.metadata.json
+│   │       doc_10_24_multi_agent_communication_engine.md
+│   │       doc_10_24_multi_agent_communication_engine.md.metadata.json
+│   │       doc_10_25_ai_runtime_engine.md
+│   │       doc_10_25_ai_runtime_engine.md.metadata.json
+│   │       doc_10_27_end_to_end_production_pipeline.md
+│   │       doc_10_27_end_to_end_production_pipeline.md.metadata.json
+│   │       doc_10_2_director_agent.md
+│   │       doc_10_2_director_agent.md.metadata.json
+│   │       doc_10_3_planner_agent.md
+│   │       doc_10_3_planner_agent.md.metadata.json
+│   │       doc_10_4_agent_coordinator.md
+│   │       doc_10_4_agent_coordinator.md.metadata.json
+│   │       doc_10_5_modeling_agent.md
+│   │       doc_10_5_modeling_agent.md.metadata.json
+│   │       doc_10_6_character_agent.md
+│   │       doc_10_6_character_agent.md.metadata.json
+│   │       doc_10_7_environment_agent.md
+│   │       doc_10_7_environment_agent.md.metadata.json
+│   │       doc_10_9_lighting_camera_agent.md
+│   │       doc_10_9_lighting_camera_agent.md.metadata.json
+│   │       
+│   ├───Stage-11
+│   │       doc_11_10_uv_mapping_command_system.md
+│   │       doc_11_10_uv_mapping_command_system.md.metadata.json
+│   │       doc_11_11_rigging_command_system.md
+│   │       doc_11_11_rigging_command_system.md.metadata.json
+│   │       doc_11_12_animation_command_system.md
+│   │       doc_11_12_animation_command_system.md.metadata.json
+│   │       doc_11_14_lighting_command_system.md
+│   │       doc_11_14_lighting_command_system.md.metadata.json
+│   │       doc_11_15_camera_command_system.md
+│   │       doc_11_15_camera_command_system.md.metadata.json
+│   │       doc_11_16_rendering_command_system.md
+│   │       doc_11_16_rendering_command_system.md.metadata.json
+│   │       doc_11_17_compositor_command_system.md
+│   │       doc_11_17_compositor_command_system.md.metadata.json
+│   │       doc_11_18_export_delivery_command_system.md
+│   │       doc_11_18_export_delivery_command_system.md.metadata.json
+│   │       doc_11_19_asset_browser_library_command_system.md
+│   │       doc_11_19_asset_browser_library_command_system.md.metadata.json
+│   │       doc_11_20_geometry_nodes_procedural_command_system.md
+│   │       doc_11_20_geometry_nodes_procedural_command_system.md.metadata.json
+│   │       doc_11_22_preferences_addons_system_configuration_command_system.md
+│   │       doc_11_22_preferences_addons_system_configuration_command_system.md.metadata.json
+│   │       doc_11_23_project_lifecycle_file_management_command_system.md
+│   │       doc_11_23_project_lifecycle_file_management_command_system.md.metadata.json
+│   │       doc_11_24_python_api_automation_command_framework.md
+│   │       doc_11_24_python_api_automation_command_framework.md.metadata.json
+│   │       doc_11_25_ai_execution_pipeline_orchestration_framework.md
+│   │       doc_11_25_ai_execution_pipeline_orchestration_framework.md.metadata.json
+│   │       doc_11_27_enterprise_production_runtime_and_studio_integration_framework.md
+│   │       doc_11_27_enterprise_production_runtime_and_studio_integration_framework.md.metadata.json
+│   │       doc_11_28_master_runtime_architecture_end_to_end_production_framework.md
+│   │       doc_11_28_master_runtime_architecture_end_to_end_production_framework.md.metadata.json
+│   │       doc_11_2_object_command_system.md
+│   │       doc_11_2_object_command_system.md.metadata.json
+│   │       doc_11_3_scene_collection_command_system.md
+│   │       doc_11_3_scene_collection_command_system.md.metadata.json
+│   │       doc_11_4_mesh_command_system.md
+│   │       doc_11_4_mesh_command_system.md.metadata.json
+│   │       doc_11_5_sculpt_command_system.md
+│   │       doc_11_5_sculpt_command_system.md.metadata.json
+│   │       doc_11_6_modifier_command_system.md
+│   │       doc_11_6_modifier_command_system.md.metadata.json
+│   │       doc_11_7_geometry_nodes_command_system.md
+│   │       doc_11_7_geometry_nodes_command_system.md.metadata.json
+│   │       doc_11_8_material_shader_command_system.md
+│   │       doc_11_8_material_shader_command_system.md.metadata.json
+│   │       doc_11_9_texture_command_system.md
+│   │       doc_11_9_texture_command_system.md.metadata.json
+│   │       
+│   ├───Stage-12
+│   │       doc_12_10_composition_intelligence_engine.md
+│   │       doc_12_10_composition_intelligence_engine.md.metadata.json
+│   │       doc_12_12_material_intelligence_engine.md
+│   │       doc_12_12_material_intelligence_engine.md.metadata.json
+│   │       doc_12_13_animation_intelligence_engine.md
+│   │       doc_12_13_animation_intelligence_engine.md.metadata.json
+│   │       doc_12_14_director_ai_2_0.md
+│   │       doc_12_14_director_ai_2_0.md.metadata.json
+│   │       doc_12_15_autonomous_scene_builder.md
+│   │       doc_12_15_autonomous_scene_builder.md.metadata.json
+│   │       doc_12_16_autonomous_project_builder.md
+│   │       doc_12_16_autonomous_project_builder.md.metadata.json
+│   │       doc_12_17_ai_feedback_engine.md
+│   │       doc_12_17_ai_feedback_engine.md.metadata.json
+│   │       doc_12_18_creative_learning_engine.md
+│   │       doc_12_18_creative_learning_engine.md.metadata.json
+│   │       doc_12_19_human_collaboration_engine.md
+│   │       doc_12_19_human_collaboration_engine.md.metadata.json
+│   │       doc_12_1_scene_understanding_engine.md
+│   │       doc_12_1_scene_understanding_engine.md.metadata.json
+│   │       doc_12_20_master_creative_intelligence_architecture.md
+│   │       doc_12_20_master_creative_intelligence_architecture.md.metadata.json
+│   │       doc_12_2_image_intelligence_engine.md
+│   │       doc_12_2_image_intelligence_engine.md.metadata.json
+│   │       doc_12_3_multi_reference_intelligence_engine.md
+│   │       doc_12_3_multi_reference_intelligence_engine.md.metadata.json
+│   │       doc_12_4_creative_reasoning_engine.md
+│   │       doc_12_4_creative_reasoning_engine.md.metadata.json
+│   │       doc_12_5_artistic_decision_engine.md
+│   │       doc_12_5_artistic_decision_engine.md.metadata.json
+│   │       doc_12_7_environment_intelligence_engine.md
+│   │       doc_12_7_environment_intelligence_engine.md.metadata.json
+│   │       doc_12_8_story_intelligence_engine.md
+│   │       doc_12_8_story_intelligence_engine.md.metadata.json
+│   │       
+│   ├───Stage-13
+│   │       doc_13_11_material_execution_engine.md
+│   │       doc_13_11_material_execution_engine.md.metadata.json
+│   │       doc_13_12_texture_execution_engine.md
+│   │       doc_13_12_texture_execution_engine.md.metadata.json
+│   │       doc_13_13_lighting_execution_engine.md
+│   │       doc_13_13_lighting_execution_engine.md.metadata.json
+│   │       doc_13_14_camera_execution_engine.md
+│   │       doc_13_14_camera_execution_engine.md.metadata.json
+│   │       doc_13_17_rendering_execution_engine.md
+│   │       doc_13_17_rendering_execution_engine.md.metadata.json
+│   │       doc_13_18_post_processing_export_engine.md
+│   │       doc_13_18_post_processing_export_engine.md.metadata.json
+│   │       doc_13_19_part1_production_archive_learning_engine.md
+│   │       doc_13_19_part1_production_archive_learning_engine.md.metadata.json
+│   │       doc_13_19_part2_knowledge_extraction_engine.md
+│   │       doc_13_19_part2_knowledge_extraction_engine.md.metadata.json
+│   │       doc_13_19_part3_asset_intelligence_framework.md
+│   │       doc_13_19_part3_asset_intelligence_framework.md.metadata.json
+│   │       doc_13_1_execution_engine_core.md
+│   │       doc_13_1_execution_engine_core.md.metadata.json
+│   │       doc_13_3_command_generation_engine.md
+│   │       doc_13_3_command_generation_engine.md.metadata.json
+│   │       doc_13_4_execution_scheduler.md
+│   │       doc_13_4_execution_scheduler.md.metadata.json
+│   │       doc_13_6_scene_execution_engine.md
+│   │       doc_13_6_scene_execution_engine.md.metadata.json
+│   │       doc_13_7_object_creation_engine.md
+│   │       doc_13_7_object_creation_engine.md.metadata.json
+│   │       doc_13_9_modifier_execution_engine.md
+│   │       doc_13_9_modifier_execution_engine.md.metadata.json
+│   │       
+│   ├───Stage-14
+│   │       doc_14_1_enterprise_multi_agent_architecture.md
+│   │       doc_14_1_enterprise_multi_agent_architecture.md.metadata.json
+│   │       
+│   └───Stage-15
+│           implementation_plan_stage15.md
+│           implementation_plan_stage15.md.metadata.json
+│           task_15.md
+│           task_15.md.metadata.json
+│           
+├───Tasks_and_Plans
+│       implementation_plan.md
+│       implementation_plan.md.metadata.json
+│       task.md
+│       task.md.metadata.json
+│       task_15.md
+│       task_15.md.metadata.json
+│       
+├───Testing
+└───Vision
+        doc_12_10_composition_intelligence_engine.md
+        doc_12_10_composition_intelligence_engine.md.metadata.json
+        doc_12_12_material_intelligence_engine.md
+        doc_12_12_material_intelligence_engine.md.metadata.json
+        doc_12_13_animation_intelligence_engine.md
+        doc_12_13_animation_intelligence_engine.md.metadata.json
+        doc_12_14_director_ai_2_0.md
+        doc_12_14_director_ai_2_0.md.metadata.json
+        doc_12_15_autonomous_scene_builder.md
+        doc_12_15_autonomous_scene_builder.md.metadata.json
+        doc_12_16_autonomous_project_builder.md
+        doc_12_16_autonomous_project_builder.md.metadata.json
+        doc_12_17_ai_feedback_engine.md
+        doc_12_17_ai_feedback_engine.md.metadata.json
+        doc_12_18_creative_learning_engine.md
+        doc_12_18_creative_learning_engine.md.metadata.json
+        doc_12_19_human_collaboration_engine.md
+        doc_12_19_human_collaboration_engine.md.metadata.json
+        doc_12_1_scene_understanding_engine.md
+        doc_12_1_scene_understanding_engine.md.metadata.json
+        doc_12_20_master_creative_intelligence_architecture.md
+        doc_12_20_master_creative_intelligence_architecture.md.metadata.json
+        doc_12_2_image_intelligence_engine.md
+        doc_12_2_image_intelligence_engine.md.metadata.json
+        doc_12_3_multi_reference_intelligence_engine.md
+        doc_12_3_multi_reference_intelligence_engine.md.metadata.json
+        doc_12_4_creative_reasoning_engine.md
+        doc_12_4_creative_reasoning_engine.md.metadata.json
+        doc_12_5_artistic_decision_engine.md
+        doc_12_5_artistic_decision_engine.md.metadata.json
+        doc_12_7_environment_intelligence_engine.md
+        doc_12_7_environment_intelligence_engine.md.metadata.json
+        doc_12_8_story_intelligence_engine.md
+        doc_12_8_story_intelligence_engine.md.metadata.json
+        

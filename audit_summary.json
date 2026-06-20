@@ -1,0 +1,48 @@
+{
+  "total_folders": 46,
+  "total_files": 255,
+  "source_files": 9,
+  "doc_files": 123,
+  "config_files": 122,
+  "asset_files": 0,
+  "test_files": 0,
+  "script_files": 0,
+  "other_files": 1,
+  "modules": {
+    "backend": [
+      "backend\\requirements.txt",
+      "backend\\src\\main.py",
+      "backend\\src\\__init__.py"
+    ],
+    "database": [
+      "database\\schema.sql"
+    ],
+    "frontend": [
+      "frontend\\package.json",
+      "frontend\\vite.config.ts",
+      "frontend\\src\\App.tsx",
+      "frontend\\src\\index.tsx"
+    ]
+  },
+  "stages": {
+    "Stage 15": 3,
+    "Stage 2": 3,
+    "Stage 5": 3,
+    "Stage 1": 2,
+    "Stage 3": 2,
+    "Stage 4": 1,
+    "Stage 6": 1,
+    "Stage 7": 1,
+    "Stage 8": 1,
+    "Stage 9": 12,
+    "Stage 10": 24,
+    "Stage 11": 24,
+    "Stage 12": 17,
+    "Stage 13": 15,
+    "Stage 14": 1
+  },
+  "phases": {
+    "Phase C": 2,
+    "Phase D": 2
+  }
+}

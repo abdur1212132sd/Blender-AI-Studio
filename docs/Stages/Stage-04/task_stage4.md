@@ -1,0 +1,18 @@
+- [/ ] Document 1: LLM Provider Manager
+- [ ] Document 2: Conversation Engine
+- [ ] Document 3: Prompt Processing Engine
+- [ ] Document 4: Intent Recognition
+- [ ] Document 5: Context Engine
+- [ ] Document 6: Blender Knowledge Base
+- [ ] Document 7: Structured Thinking Engine
+- [ ] Document 8: Response Generator
+- [ ] Document 9: Memory Interface
+- [ ] Document 10: Future Vision Interface
+- [ ] Document 11: Future Planner Interface
+- [ ] Document 12: AI Configuration
+- [ ] Document 13: AI Logging
+- [ ] Document 14: Error Recovery
+- [ ] Document 15: Performance Optimizations
+- [ ] Document 16: Security
+- [ ] Document 17: Testing Strategy
+- [ ] Document 18: Architectural Overview & Diagrams

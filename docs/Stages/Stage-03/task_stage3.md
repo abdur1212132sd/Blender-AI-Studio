@@ -1,0 +1,18 @@
+- [ ] Document 1: Application Layout
+- [ ] Document 2: Chat Interface
+- [ ] Document 3: Project Manager UI
+- [ ] Document 4: Asset Manager UI
+- [ ] Document 5: File Upload Experience
+- [ ] Document 6: Progress Panel UI
+- [ ] Document 7: Connection Panel UI
+- [ ] Document 8: Settings Page UI
+- [ ] Document 9: Notification System UI
+- [ ] Document 10: Global Search UI
+- [ ] Document 11: User Profile UI
+- [ ] Document 12: Help Center UI
+- [ ] Document 13: Theme System Design
+- [ ] Document 14: Reusable Component Library Spec
+- [ ] Document 15: Responsive Design Guidelines
+- [ ] Document 16: UI Animations Specification
+- [ ] Document 17: Accessibility Guidelines
+- [ ] Document 18: Final Polishing Checklist
