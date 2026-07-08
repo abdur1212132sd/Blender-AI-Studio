@@ -21,3 +21,33 @@ build/
 # OS files
 Thumbs.db
 .DS_Store
+
+# Security and Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+client_secret*.json
+token.json
+oauth*.json
+*.pem
+*.key
+
+# Local Runtime and DB
+*.db
+*.sqlite
+*.sqlite3
+faiss_index.bin
+
+# Google Cloud SDK
+google-cloud-sdk/
+
+# Logs and Coverage
+logs/
+*.log
+.coverage
+htmlcov/
+coverage/
+.pytest_cache/
+

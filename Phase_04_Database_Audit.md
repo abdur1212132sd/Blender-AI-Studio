@@ -1,0 +1,35 @@
+# Phase 4: Database Audit
+
+## Models Detected
+- **Connector** in `backend\src\connector\connector_models.py`
+- **ConnectorSession** in `backend\src\connector\connector_models.py`
+- **ConnectorLog** in `backend\src\connector\connector_models.py`
+- **ConnectorEvent** in `backend\src\connector\connector_models.py`
+- **FileTransferRecord** in `backend\src\connector\connector_models.py`
+- **Collection** in `backend\src\database\models\collection.py`
+- **Scene** in `backend\src\database\models\scene.py`
+- **CostLog** in `backend\src\db\models.py`
+- **User** in `backend\src\db\models.py`
+- **Project** in `backend\src\db\models.py`
+- **Scene** in `backend\src\db\models.py`
+- **Collection** in `backend\src\db\models.py`
+- **Object** in `backend\src\db\models.py`
+- **Camera** in `backend\src\db\models.py`
+- **Light** in `backend\src\db\models.py`
+- **Material** in `backend\src\db\models.py`
+- **Modifier** in `backend\src\db\models.py`
+- **GeometryNode** in `backend\src\db\models.py`
+- **ShaderNode** in `backend\src\db\models.py`
+- **CompositorNode** in `backend\src\db\models.py`
+- **Animation** in `backend\src\db\models.py`
+- **RenderSetting** in `backend\src\db\models.py`
+- **Asset** in `backend\src\db\models.py`
+- **Collection** in `backend\src\db\models\collection.py`
+- **AgentStatusEnum** in `backend\src\orchestrator\orchestrator_models.py`
+- **TaskStatusEnum** in `backend\src\orchestrator\orchestrator_models.py`
+- **AgentRegistryModel** in `backend\src\orchestrator\orchestrator_models.py`
+- **AgentHealthModel** in `backend\src\orchestrator\orchestrator_models.py`
+- **WorkflowExecutionModel** in `backend\src\orchestrator\orchestrator_models.py`
+- **AgentTaskModel** in `backend\src\orchestrator\orchestrator_models.py`
+- **AgentMessageModel** in `backend\src\orchestrator\orchestrator_models.py`
+- **AgentEventModel** in `backend\src\orchestrator\orchestrator_models.py`
